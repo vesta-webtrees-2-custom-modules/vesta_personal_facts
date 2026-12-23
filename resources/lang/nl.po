@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: webtrees 1.0\n"
 "Report-Msgid-Bugs-To: ric@richard-cissee.de\n"
 "POT-Creation-Date: 2024-11-10 09:19+0100\n"
-"PO-Revision-Date: 2026-02-12 07:09+0000\n"
-"Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 10:00+0000\n"
+"Last-Translator: TheDutchJewel "
+"<thedutchjewel@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/vesta-webtrees-"
 "custom-modules/vesta-facts-and-events/nl/>\n"
 "Language: nl\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. I18N: Module Configuration
 #: IndividualFactsTabModuleTrait.php:199
@@ -108,7 +109,7 @@ msgstr "Doop van een peetzoon"
 #. I18N: Module Configuration
 #: FunctionsFactPlace.php:93 IndividualFactsTabModuleTrait.php:230
 msgid "Custom Map Provider"
-msgstr "Andere kaartprovider"
+msgstr "Aangepaste kaartaanbieder"
 
 #. I18N: Module Configuration
 #: IndividualFactsTabModuleTrait.php:81
@@ -336,7 +337,8 @@ msgstr "Getuige bij huwelijk"
 #. I18N: Module Configuration
 #: IndividualFactsTabModuleTrait.php:233
 msgid "You can also configure a custom map provider. Enter its name here."
-msgstr "U kunt ook een aangepaste kaartprovider configureren. Voer hier de naam in."
+msgstr ""
+"U kunt ook een aangepaste kaartaanbieder configureren. Voer hier de naam in."
 
 #. I18N: Module Configuration
 #: IndividualFactsTabModuleTrait.php:145 IndividualFactsTabModuleTrait.php:165
